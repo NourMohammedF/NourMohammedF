@@ -23,15 +23,12 @@ I build practical AI and automation systems with **3+ years of hands-on experien
 
 My background combines software automation, mathematics education, and video production. I built an AI-assisted production pipeline that supported **50+ published videos**, and I continue to develop FastAPI and agent-based projects.
 
-## Selected projects
+## Featured repositories
 
-| Project | What it does |
-| --- | --- |
-| [🎬 ToonTalk Studios](https://github.com/NourMohammedF/ToonTalk-Studios) | Python pipeline for AI-assisted video production and publishing; supported 50+ videos. |
-| [📱 Reddit Stories Reel Maker](https://github.com/NourMohammedF/Reddit-stories-reel-maker) | Automates a story-to-short-video workflow with narration and video assembly. |
-| [🤖 AI Academic Advisor](https://github.com/NourMohammedF/AI-Academic-Advisor) | AI-supported academic advising application. |
-| [📈 YouTube SEO Analyzer](https://github.com/NourMohammedF/YouTube-Seo-Analyzer) | Script analysis and YouTube metadata workflow. |
-| [☎️ Real Estate AI Call Center](https://github.com/NourMohammedF/real-estate-ai-call-center) | AI-enabled call workflow project. |
+<p align="center">
+  <a href="https://github.com/NourMohammedF/ToonTalk-Studios"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NourMohammedF&repo=ToonTalk-Studios&theme=github_dark&show_owner=false" alt="ToonTalk Studios repository card" width="49%" /></a>
+  <a href="https://github.com/NourMohammedF/AI-Academic-Advisor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NourMohammedF&repo=AI-Academic-Advisor&theme=github_dark&show_owner=false" alt="AI Academic Advisor repository card" width="49%" /></a>
+</p>
 
 ## Tools I use
 
@@ -45,12 +42,6 @@ My background combines software automation, mathematics education, and video pro
 </p>
 
 **Also:** Selenium · REST APIs · LlamaIndex · smolagents · ComfyUI · SDXL · AnimateDiff · text-to-speech
-
-## A little automation in motion
-
-<p align="center">
-  <img src="assets/automation-walk.gif" alt="Original animated stick figure walking along a workflow path" width="100%" />
-</p>
 
 ## Contribution animation
 
