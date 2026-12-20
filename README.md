@@ -52,14 +52,16 @@ My background combines software automation, mathematics education, and video pro
   <img src="assets/automation-walk.gif" alt="Original animated stick figure walking along a workflow path" width="100%" />
 </p>
 
-## Contribution snake
+## Contribution animation
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake.svg" />
-    <img src="assets/contribution-snake.gif" alt="Animated snake moving across my GitHub contribution graph" width="100%" />
+    <img src="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake-dark.svg" alt="Animated snake moving across umenzi's GitHub contribution graph" width="100%" />
   </picture>
 </p>
+
+<p align="center"><sub>Animated from <a href="https://github.com/umenzi">@umenzi's public GitHub contribution activity</a>.</sub></p>
 
 <p align="center"><sub>Building useful systems, one workflow at a time.</sub></p>
