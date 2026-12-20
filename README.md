@@ -1,9 +1,7 @@
-<h1 align="center">Nour Mohamed Fawzy</h1>
-<p align="center"><strong>AI Automation Engineer · Python Developer · LLM Workflows</strong></p>
-
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=720&height=44&lines=AI+Automation+Engineer;Python+%26+LLM+Workflows;Building+useful+AI-powered+tools" alt="AI Automation Engineer · Python and LLM Workflows · Building useful AI-powered tools" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=1100&color=34D399&center=true&vCenter=true&width=720&height=54&lines=Nour+Mohamed+Fawzy" alt="Nour Mohamed Fawzy" /></a>
 </p>
+<p align="center"><strong>AI Automation Engineer · Python Developer · LLM Workflows</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nour-mohamed-fawzy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -25,8 +23,8 @@ My background combines software automation, mathematics education, and video pro
 ## Featured repositories
 
 <p align="center">
-  <a href="https://github.com/NourMohammedF/ToonTalk-Studios"><img src="assets/featured-toontalk.gif" alt="Animated ToonTalk Studios card with a walking stick figure, Python pipeline, and 50+ published videos" width="49%" /></a>
-  <a href="https://github.com/NourMohammedF/AI-Academic-Advisor"><img src="assets/featured-academic-advisor.gif" alt="Animated AI Academic Advisor card with a walking stick figure, RAG app, and TypeScript" width="49%" /></a>
+  <a href="https://github.com/NourMohammedF/ToonTalk-Studios"><img src="assets/toontalk-runner.gif" alt="Animated ToonTalk Studios card with a running stick figure and a bouncing play tile" width="49%" /></a>
+  <a href="https://github.com/NourMohammedF/AI-Academic-Advisor"><img src="assets/academic-study-session.gif" alt="Animated AI Academic Advisor card with a seated student typing as a study checklist updates" width="49%" /></a>
 </p>
 
 ## Tools I use
