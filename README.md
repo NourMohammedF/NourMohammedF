@@ -34,7 +34,11 @@ My background combines software automation with mathematics education and video 
 ## Contribution snake
 
 <p align="center">
-  <img src="assets/contribution-snake.gif" alt="Animated snake moving across a contribution-style grid" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake.svg" />
+    <img src="assets/contribution-snake.gif" alt="Animated snake moving across my GitHub contribution graph" width="100%" />
+  </picture>
 </p>
 
 <p align="center"><sub>Building useful systems, one workflow at a time.</sub></p>
