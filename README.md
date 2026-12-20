@@ -62,6 +62,4 @@ My background combines software automation, mathematics education, and video pro
   </picture>
 </p>
 
-<p align="center"><sub>Animated from <a href="https://github.com/umenzi">@umenzi's public GitHub contribution activity</a>.</sub></p>
-
 <p align="center"><sub>Building useful systems, one workflow at a time.</sub></p>
