@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Nour Mohamed Fawzy | AI Automation Engineer" width="100%" />
+  <img src="assets/profile-banner.png" alt="Pixel-style banner for Nour Mohamed Fawzy, AI Automation Engineer; Python, LLM agents, automation, 3+ years hands-on, and 50+ videos." width="100%" />
 </div>
 
 <p align="center">
