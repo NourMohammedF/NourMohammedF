@@ -1,6 +1,5 @@
-<div align="center">
-  <img src="assets/profile-banner-pixel.png" alt="Pixel-style banner for Nour Mohamed Fawzy, AI Automation Engineer; Python, LLM agents, automation, 3+ years hands-on, and 50+ videos." width="100%" />
-</div>
+<h1 align="center">Nour Mohamed Fawzy</h1>
+<p align="center"><strong>AI Automation Engineer · Python Developer · LLM Workflows</strong></p>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=720&height=44&lines=AI+Automation+Engineer;Python+%26+LLM+Workflows;Building+useful+AI-powered+tools" alt="AI Automation Engineer · Python and LLM Workflows · Building useful AI-powered tools" /></a>
