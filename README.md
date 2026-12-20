@@ -28,8 +28,4 @@ Python · FastAPI · Playwright · Selenium · LLM APIs · LangGraph · LlamaInd
 
 ## Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake.svg" />
-  <img alt="Animated snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/NourMohammedF/NourMohammedF/output/github-snake.svg" />
-</picture>
+![Animated snake on a contribution-style grid](assets/contribution-snake.gif)
