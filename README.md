@@ -26,8 +26,8 @@ My background combines software automation, mathematics education, and video pro
 ## Featured repositories
 
 <p align="center">
-  <a href="https://github.com/NourMohammedF/ToonTalk-Studios"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NourMohammedF&repo=ToonTalk-Studios&theme=github_dark&show_owner=false" alt="ToonTalk Studios repository card" width="49%" /></a>
-  <a href="https://github.com/NourMohammedF/AI-Academic-Advisor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NourMohammedF&repo=AI-Academic-Advisor&theme=github_dark&show_owner=false" alt="AI Academic Advisor repository card" width="49%" /></a>
+  <a href="https://github.com/NourMohammedF/ToonTalk-Studios"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NourMohammedF&repo=ToonTalk-Studios&theme=github_dark&show_owner=false&cache_seconds=1" alt="ToonTalk Studios repository card" width="49%" /></a>
+  <a href="https://github.com/NourMohammedF/AI-Academic-Advisor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NourMohammedF&repo=AI-Academic-Advisor&theme=github_dark&show_owner=false&cache_seconds=1" alt="AI Academic Advisor repository card" width="49%" /></a>
 </p>
 
 ## Tools I use
