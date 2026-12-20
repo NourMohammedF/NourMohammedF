@@ -62,4 +62,6 @@ My background combines software automation, mathematics education, and video pro
   </picture>
 </p>
 
+<p align="center"><sub>Snake animation generated from my contributions with <a href="https://github.com/Platane/snk">Platane/snk</a>; palette inspired by <a href="https://github.com/umenzi">umenzi</a>.</sub></p>
+
 <p align="center"><sub>Building useful systems, one workflow at a time.</sub></p>
