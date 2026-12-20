@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Nour Mohamed Fawzy | AI Automation Engineer" width="100%" />
+  <img src="assets/profile-banner.png" alt="Nour Mohamed Fawzy | AI Automation Engineer" width="100%" />
 </div>
 
 <p align="center">
